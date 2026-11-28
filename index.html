@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NC Player – kho LUT</title>
+<style>
+  :root { --bg:#0f1012; --card:#17191d; --text:#e9eaec; --muted:#9aa0a8; --line:#2a2d33; --accent:#ff9f43; --pink:#ff6b9d; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:880px; margin:0 auto; padding:40px 16px 64px; }
+  h1 { font-size:28px; margin:0 0 6px; }
+  .lead { color:var(--muted); margin:0 0 24px; }
+  code { background:#22252b; padding:2px 6px; border-radius:4px; font-size:13px; word-break:break-all; }
+  .pack { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin:18px 0; }
+  .pack header { display:flex; flex-wrap:wrap; align-items:center; gap:10px; }
+  .pack h2 { font-size:19px; margin:0; }
+  .tag { font-size:11px; font-weight:700; padding:2px 7px; border-radius:4px; background:rgba(255,159,67,.18); color:var(--accent); }
+  .tag.look { background:rgba(255,107,157,.18); color:var(--pink); }
+  .ver { color:var(--muted); font-size:13px; margin-left:auto; }
+  .pack p { color:var(--muted); margin:8px 0 12px; }
+  ul { list-style:none; padding:0; margin:0; columns:2; column-gap:24px; }
+  li { display:flex; justify-content:space-between; gap:8px; padding:4px 0; border-bottom:1px solid var(--line); break-inside:avoid; }
+  li span { color:var(--muted); font-size:12px; white-space:nowrap; }
+  a { color:var(--text); text-decoration:none; } a:hover { color:var(--accent); }
+  .app { background:rgba(255,159,67,.12); border:1px solid rgba(255,159,67,.35); padding:10px 14px; border-radius:10px; }
+  footer { color:var(--muted); font-size:13px; margin-top:28px; }
+  @media (max-width:600px) { ul { columns:1; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>NC Player – kho LUT</h1>
+  <p class="lead">LUT gốc do NC Player tạo ra: look sáng tạo và chuyển đổi Log → Rec.709 cho nhiều hãng máy. NC Player tự cập nhật kho từ trang này mỗi ngày.</p>
+  
+  <p>Nguồn cập nhật cho NC Player: <code>feed.json</code> ở cùng thư mục với trang này.</p>
+  
+<section class="pack">
+  <header><h2>NC Looks</h2><span class="tag look">LOOK · đầu vào Rec.709</span><span class="ver">v1 · 12 LUT</span></header>
+  <p>12 look sáng tạo gốc của NC Player (cưới ấm, sáng trong, teal &amp; orange, film, đen trắng…). Đầu vào Rec.709 – áp sau bước chuyển Log→709.</p>
+  <ul><li><a href="nc-looks/NC%20BW%20Classic.cube" download>NC BW Classic</a><span>948 KB</span></li>
+<li><a href="nc-looks/NC%20BW%20Soft.cube" download>NC BW Soft</a><span>948 KB</span></li>
+<li><a href="nc-looks/NC%20Cinematic%20Cool.cube" download>NC Cinematic Cool</a><span>948 KB</span></li>
+<li><a href="nc-looks/NC%20Clean%20Airy.cube" download>NC Clean Airy</a><span>948 KB</span></li>
+<li><a href="nc-looks/NC%20Film%20Fade.cube" download>NC Film Fade</a><span>948 KB</span></li>
+<li><a href="nc-looks/NC%20Golden%20Hour.cube" download>NC Golden Hour</a><span>948 KB</span></li>
+<li><a href="nc-looks/NC%20Moody.cube" download>NC Moody</a><span>948 KB</span></li>
+<li><a href="nc-looks/NC%20Pastel.cube" download>NC Pastel</a><span>948 KB</span></li>
+<li><a href="nc-looks/NC%20Teal%20Orange.cube" download>NC Teal Orange</a><span>948 KB</span></li>
+<li><a href="nc-looks/NC%20Vintage.cube" download>NC Vintage</a><span>948 KB</span></li>
+<li><a href="nc-looks/NC%20Vivid.cube" download>NC Vivid</a><span>948 KB</span></li>
+<li><a href="nc-looks/NC%20Wedding%20Warm.cube" download>NC Wedding Warm</a><span>948 KB</span></li></ul>
+</section>
+<section class="pack">
+  <header><h2>NC Log → Rec.709</h2><span class="tag conversion">LOG → REC.709</span><span class="ver">v1 · 19 LUT</span></header>
+  <p>LUT chuyển Log→Rec.709 (tone map AgX) cho 19 cấu hình máy: Sony, Panasonic, Fujifilm, Nikon, Canon, DJI, Apple, ARRI, Blackmagic, RED. Dùng được cả trong Resolve, Premiere, FCP hoặc nạp vào máy quay.</p>
+  <ul><li><a href="nc-log-to-709/Apple%20Log%202%20Apple%20Wide%20Gamut%20to%20Rec709%20NC.cube" download>Apple Log 2 Apple Wide Gamut to Rec709 NC</a><span>948 KB</span></li>
+<li><a href="nc-log-to-709/Apple%20Log%20BT.2020%20to%20Rec709%20NC.cube" download>Apple Log BT.2020 to Rec709 NC</a><span>948 KB</span></li>
+<li><a href="nc-log-to-709/ARRI%20LogC3%20EI%20800%20AWG3%20to%20Rec709%20NC.cube" download>ARRI LogC3 EI 800 AWG3 to Rec709 NC</a><span>948 KB</span></li>
+<li><a href="nc-log-to-709/ARRI%20LogC4%20AWG4%20to%20Rec709%20NC.cube" download>ARRI LogC4 AWG4 to Rec709 NC</a><span>948 KB</span></li>
+<li><a href="nc-log-to-709/Blackmagic%20Film%20Gen%205%20Wide%20Gamut%20to%20Rec709%20NC.cube" download>Blackmagic Film Gen 5 Wide Gamut to Rec709 NC</a><span>948 KB</span></li>
+<li><a href="nc-log-to-709/Canon%20Log%202%20Cinema%20Gamut%20to%20Rec709%20NC.cube" download>Canon Log 2 Cinema Gamut to Rec709 NC</a><span>948 KB</span></li>
+<li><a href="nc-log-to-709/Canon%20Log%203%20BT.709%20to%20Rec709%20NC.cube" download>Canon Log 3 BT.709 to Rec709 NC</a><span>948 KB</span></li>
+<li><a href="nc-log-to-709/Canon%20Log%203%20Cinema%20Gamut%20to%20Rec709%20NC.cube" download>Canon Log 3 Cinema Gamut to Rec709 NC</a><span>948 KB</span></li>
+<li><a href="nc-log-to-709/Canon%20Log%20BT.709%20to%20Rec709%20NC.cube" download>Canon Log BT.709 to Rec709 NC</a><span>948 KB</span></li>
+<li><a href="nc-log-to-709/DJI%20D-Log%20D-Gamut%20to%20Rec709%20NC.cube" download>DJI D-Log D-Gamut to Rec709 NC</a><span>948 KB</span></li>
+<li><a href="nc-log-to-709/Fujifilm%20F-Log%20F-Gamut%20to%20Rec709%20NC.cube" download>Fujifilm F-Log F-Gamut to Rec709 NC</a><span>948 KB</span></li>
+<li><a href="nc-log-to-709/Fujifilm%20F-Log2%20C%20F-Gamut%20C%20to%20Rec709%20NC.cube" download>Fujifilm F-Log2 C F-Gamut C to Rec709 NC</a><span>948 KB</span></li>
+<li><a href="nc-log-to-709/Fujifilm%20F-Log2%20F-Gamut%20to%20Rec709%20NC.cube" download>Fujifilm F-Log2 F-Gamut to Rec709 NC</a><span>948 KB</span></li>
+<li><a href="nc-log-to-709/Nikon%20N-Log%20N-Gamut%20to%20Rec709%20NC.cube" download>Nikon N-Log N-Gamut to Rec709 NC</a><span>948 KB</span></li>
+<li><a href="nc-log-to-709/Panasonic%20V-Log%20V-Gamut%20to%20Rec709%20NC.cube" download>Panasonic V-Log V-Gamut to Rec709 NC</a><span>948 KB</span></li>
+<li><a href="nc-log-to-709/RED%20Log3G10%20RWG%20to%20Rec709%20NC.cube" download>RED Log3G10 RWG to Rec709 NC</a><span>948 KB</span></li>
+<li><a href="nc-log-to-709/Sony%20S-Log2%20S-Gamut%20to%20Rec709%20NC.cube" download>Sony S-Log2 S-Gamut to Rec709 NC</a><span>948 KB</span></li>
+<li><a href="nc-log-to-709/Sony%20S-Log3%20S-Gamut3%20to%20Rec709%20NC.cube" download>Sony S-Log3 S-Gamut3 to Rec709 NC</a><span>948 KB</span></li>
+<li><a href="nc-log-to-709/Sony%20S-Log3%20S-Gamut3.Cine%20to%20Rec709%20NC.cube" download>Sony S-Log3 S-Gamut3.Cine to Rec709 NC</a><span>948 KB</span></li></ul>
+</section>
+  <footer>Tất cả LUT trên trang này do NC Player tạo ra và được phép dùng tự do. Không chứa LUT thương mại hay LUT của hãng máy.</footer>
+</main>
+</body>
+</html>

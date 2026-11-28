@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "packs": [
+    {
+      "id": "nc-looks",
+      "name": "NC Looks",
+      "kind": "look",
+      "version": 1,
+      "description": "12 look sáng tạo gốc của NC Player (cưới ấm, sáng trong, teal & orange, film, đen trắng…). Đầu vào Rec.709 – áp sau bước chuyển Log→709.",
+      "files": [
+        {
+          "path": "NC BW Classic.cube",
+          "size": 970534,
+          "sha256": "daa8357ed2c1319351e20cb0aea37627f2f75a40b643ab00bbf3f427dd619c3d",
+          "url": "nc-looks/NC%20BW%20Classic.cube"
+        },
+        {
+          "path": "NC BW Soft.cube",
+          "size": 970511,
+          "sha256": "f709852076e08c08982149a4effe36c268c1f45792933197335c0da778f450e1",
+          "url": "nc-looks/NC%20BW%20Soft.cube"
+        },
+        {
+          "path": "NC Cinematic Cool.cube",
+          "size": 970546,
+          "sha256": "973f0870b84e6bcb1b26c03269f57f3443d359920c9dfe0bdbabcb96da823884",
+          "url": "nc-looks/NC%20Cinematic%20Cool.cube"
+        },
+        {
+          "path": "NC Clean Airy.cube",
+          "size": 970543,
+          "sha256": "38ed4685b1452a230b66c9c19d51e7cefe1decd6d23a6f675fae52a21478baa4",
+          "url": "nc-looks/NC%20Clean%20Airy.cube"
+        },
+        {
+          "path": "NC Film Fade.cube",
+          "size": 970530,
+          "sha256": "7b308093985ac96f5f64a857163bd415ef7bf804f09849e9674ca20b546d2167",
+          "url": "nc-looks/NC%20Film%20Fade.cube"
+        },
+        {
+          "path": "NC Golden Hour.cube",
+          "size": 970521,
+          "sha256": "f526c89dfc68176c9ca55b67986de4d4011bf9b5b637526da3a19b8204da4896",
+          "url": "nc-looks/NC%20Golden%20Hour.cube"
+        },
+        {
+          "path": "NC Moody.cube",
+          "size": 970512,
+          "sha256": "7df8fc201d7e2048755f80969ec9e21481cd379d9e4803b8f21bb961fcdeea42",
+          "url": "nc-looks/NC%20Moody.cube"
+        },
+        {
+          "path": "NC Pastel.cube",
+          "size": 970521,
+          "sha256": "f6a6556d43b64e6b20268ab20c71948262c03a2ecbbcc5dcd748c0ca5fc52408",
+          "url": "nc-looks/NC%20Pastel.cube"
+        },
+        {
+          "path": "NC Teal Orange.cube",
+          "size": 970538,
+          "sha256": "300f99eaa8d200f1983e8180941bd98d49b6d8cb23ac50bdbddea772e6b6cf9e",
+          "url": "nc-looks/NC%20Teal%20Orange.cube"
+        },
+        {
+          "path": "NC Vintage.cube",
+          "size": 970516,
+          "sha256": "d425eb94e07d2dbba670baea32a1d785a83db86d414b8855be071d35060eae9b",
+          "url": "nc-looks/NC%20Vintage.cube"
+        },
+        {
+          "path": "NC Vivid.cube",
+          "size": 970524,
+          "sha256": "9fd2b36b2428f52b01deefdd8194a1d94962f818bdd4c7421ccfccecb0479e32",
+          "url": "nc-looks/NC%20Vivid.cube"
+        },
+        {
+          "path": "NC Wedding Warm.cube",
+          "size": 970543,
+          "sha256": "47df499f96cf2a9929f9408311e9dc28886078b79791b93e682016e7bb0898e8",
+          "url": "nc-looks/NC%20Wedding%20Warm.cube"
+        }
+      ]
+    },
+    {
+      "id": "nc-log-to-709",
+      "name": "NC Log → Rec.709",
+      "kind": "conversion",
+      "version": 1,
+      "description": "LUT chuyển Log→Rec.709 (tone map AgX) cho 19 cấu hình máy: Sony, Panasonic, Fujifilm, Nikon, Canon, DJI, Apple, ARRI, Blackmagic, RED. Dùng được cả trong Resolve, Premiere, FCP hoặc nạp vào máy quay.",
+      "files": [
+        {
+          "path": "Apple Log 2 Apple Wide Gamut to Rec709 NC.cube",
+          "size": 970622,
+          "sha256": "40b3a069bd7d1ccb0318cbb1330f5e15ec4a630385c25c52fd1555152fbf7e3a",
+          "url": "nc-log-to-709/Apple%20Log%202%20Apple%20Wide%20Gamut%20to%20Rec709%20NC.cube"
+        },
+        {
+          "path": "Apple Log BT.2020 to Rec709 NC.cube",
+          "size": 970600,
+          "sha256": "f3171afbfa25ae354d04e14a1925d5d82162223a20cea24504736d4dc345bcb7",
+          "url": "nc-log-to-709/Apple%20Log%20BT.2020%20to%20Rec709%20NC.cube"
+        },
+        {
+          "path": "ARRI LogC3 EI 800 AWG3 to Rec709 NC.cube",
+          "size": 970612,
+          "sha256": "b8333d4c863d6d313e4bc2d1a8f1c44c6323b441d811df69953de1360324efff",
+          "url": "nc-log-to-709/ARRI%20LogC3%20EI%20800%20AWG3%20to%20Rec709%20NC.cube"
+        },
+        {
+          "path": "ARRI LogC4 AWG4 to Rec709 NC.cube",
+          "size": 970596,
+          "sha256": "5318087c1da199be17fcb1831d3bb2e1c19d58e901876d801f570cae563e0cc3",
+          "url": "nc-log-to-709/ARRI%20LogC4%20AWG4%20to%20Rec709%20NC.cube"
+        },
+        {
+          "path": "Blackmagic Film Gen 5 Wide Gamut to Rec709 NC.cube",
+          "size": 970630,
+          "sha256": "8565967775c2c69a600d1e7a7c864cb13fa4d7335e219c73d51719567a34cf77",
+          "url": "nc-log-to-709/Blackmagic%20Film%20Gen%205%20Wide%20Gamut%20to%20Rec709%20NC.cube"
+        },
+        {
+          "path": "Canon Log 2 Cinema Gamut to Rec709 NC.cube",
+          "size": 970614,
+          "sha256": "415ea95c95d653e622101ed3f35ffa408f8300ec7088c3c43e55fe293e8288b5",
+          "url": "nc-log-to-709/Canon%20Log%202%20Cinema%20Gamut%20to%20Rec709%20NC.cube"
+        },
+        {
+          "path": "Canon Log 3 BT.709 to Rec709 NC.cube",
+          "size": 970602,
+          "sha256": "b68e81994a69376efe417093564620fc1923c71361d6a7c60feded29de704b1c",
+          "url": "nc-log-to-709/Canon%20Log%203%20BT.709%20to%20Rec709%20NC.cube"
+        },
+        {
+          "path": "Canon Log 3 Cinema Gamut to Rec709 NC.cube",
+          "size": 970614,
+          "sha256": "1dae0dcbcd1eaf374240533b656059bf442da0b740c9c6c65aa6029b96bfea5d",
+          "url": "nc-log-to-709/Canon%20Log%203%20Cinema%20Gamut%20to%20Rec709%20NC.cube"
+        },
+        {
+          "path": "Canon Log BT.709 to Rec709 NC.cube",
+          "size": 970598,
+          "sha256": "5319c6317bc54145d2961470138a21b6b0bdc315331bd9dd355040a8fb5fe597",
+          "url": "nc-log-to-709/Canon%20Log%20BT.709%20to%20Rec709%20NC.cube"
+        },
+        {
+          "path": "DJI D-Log D-Gamut to Rec709 NC.cube",
+          "size": 970596,
+          "sha256": "6de84dc20e9e47d18366828ca30e6b039890ccb5cba466d688a02869a88206ee",
+          "url": "nc-log-to-709/DJI%20D-Log%20D-Gamut%20to%20Rec709%20NC.cube"
+        },
+        {
+          "path": "Fujifilm F-Log F-Gamut to Rec709 NC.cube",
+          "size": 970601,
+          "sha256": "0b24e58deaa740d7248516a7850ffaf11db048a10bb2e4b385a3cc9fb2891180",
+          "url": "nc-log-to-709/Fujifilm%20F-Log%20F-Gamut%20to%20Rec709%20NC.cube"
+        },
+        {
+          "path": "Fujifilm F-Log2 C F-Gamut C to Rec709 NC.cube",
+          "size": 970611,
+          "sha256": "7658d8dc6a3088f0142b815fbacfc45c0e2c94b973f3d297aa9c993defd973ed",
+          "url": "nc-log-to-709/Fujifilm%20F-Log2%20C%20F-Gamut%20C%20to%20Rec709%20NC.cube"
+        },
+        {
+          "path": "Fujifilm F-Log2 F-Gamut to Rec709 NC.cube",
+          "size": 970603,
+          "sha256": "f4b52fd6d6ea4388bdbad8db7d33eb8a5592a2006cf9e35467be81bf9041f205",
+          "url": "nc-log-to-709/Fujifilm%20F-Log2%20F-Gamut%20to%20Rec709%20NC.cube"
+        },
+        {
+          "path": "Nikon N-Log N-Gamut to Rec709 NC.cube",
+          "size": 970598,
+          "sha256": "8df430b3b0dc32266bb3510700f71212ee2f35bc208d79075461713ae0f304e3",
+          "url": "nc-log-to-709/Nikon%20N-Log%20N-Gamut%20to%20Rec709%20NC.cube"
+        },
+        {
+          "path": "Panasonic V-Log V-Gamut to Rec709 NC.cube",
+          "size": 970602,
+          "sha256": "d1f9bb99269c9293f736c9fb21f737d2caee028319354aabdeb4b13f557c739f",
+          "url": "nc-log-to-709/Panasonic%20V-Log%20V-Gamut%20to%20Rec709%20NC.cube"
+        },
+        {
+          "path": "RED Log3G10 RWG to Rec709 NC.cube",
+          "size": 970596,
+          "sha256": "2f3253c2b7c4f136447f5b43640d89bed4d77fcac1de0f0914d5327547a27439",
+          "url": "nc-log-to-709/RED%20Log3G10%20RWG%20to%20Rec709%20NC.cube"
+        },
+        {
+          "path": "Sony S-Log2 S-Gamut to Rec709 NC.cube",
+          "size": 970599,
+          "sha256": "8d4d6b4ef533f541206027f998e7e7af6431efbe34f450d08ec8755e057c1625",
+          "url": "nc-log-to-709/Sony%20S-Log2%20S-Gamut%20to%20Rec709%20NC.cube"
+        },
+        {
+          "path": "Sony S-Log3 S-Gamut3 to Rec709 NC.cube",
+          "size": 970601,
+          "sha256": "2ca5c46963105d10d23e5adbcd94f4404ce12cd1377de0fa25a5406956aa6849",
+          "url": "nc-log-to-709/Sony%20S-Log3%20S-Gamut3%20to%20Rec709%20NC.cube"
+        },
+        {
+          "path": "Sony S-Log3 S-Gamut3.Cine to Rec709 NC.cube",
+          "size": 970611,
+          "sha256": "2e57f5b6db1ee9e514716c57dce7edf2feff31275fa60d7fce99ae9257142659",
+          "url": "nc-log-to-709/Sony%20S-Log3%20S-Gamut3.Cine%20to%20Rec709%20NC.cube"
+        }
+      ]
+    }
+  ]
+}

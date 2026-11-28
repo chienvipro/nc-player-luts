@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "packs": [
+    {
+      "id": "nc-looks",
+      "name": "NC Looks",
+      "kind": "look",
+      "version": 1,
+      "description": "12 look sáng tạo gốc của NC Player (cưới ấm, sáng trong, teal & orange, film, đen trắng…). Đầu vào Rec.709 – áp sau bước chuyển Log→709.",
+      "files": [
+        {
+          "path": "NC BW Classic.cube"
+        },
+        {
+          "path": "NC BW Soft.cube"
+        },
+        {
+          "path": "NC Cinematic Cool.cube"
+        },
+        {
+          "path": "NC Clean Airy.cube"
+        },
+        {
+          "path": "NC Film Fade.cube"
+        },
+        {
+          "path": "NC Golden Hour.cube"
+        },
+        {
+          "path": "NC Moody.cube"
+        },
+        {
+          "path": "NC Pastel.cube"
+        },
+        {
+          "path": "NC Teal Orange.cube"
+        },
+        {
+          "path": "NC Vintage.cube"
+        },
+        {
+          "path": "NC Vivid.cube"
+        },
+        {
+          "path": "NC Wedding Warm.cube"
+        }
+      ]
+    },
+    {
+      "id": "nc-log-to-709",
+      "name": "NC Log → Rec.709",
+      "kind": "conversion",
+      "version": 1,
+      "description": "LUT chuyển Log→Rec.709 (tone map AgX) cho 19 cấu hình máy: Sony, Panasonic, Fujifilm, Nikon, Canon, DJI, Apple, ARRI, Blackmagic, RED. Dùng được cả trong Resolve, Premiere, FCP hoặc nạp vào máy quay.",
+      "files": [
+        {
+          "path": "Apple Log 2 Apple Wide Gamut to Rec709 NC.cube"
+        },
+        {
+          "path": "Apple Log BT.2020 to Rec709 NC.cube"
+        },
+        {
+          "path": "ARRI LogC3 EI 800 AWG3 to Rec709 NC.cube"
+        },
+        {
+          "path": "ARRI LogC4 AWG4 to Rec709 NC.cube"
+        },
+        {
+          "path": "Blackmagic Film Gen 5 Wide Gamut to Rec709 NC.cube"
+        },
+        {
+          "path": "Canon Log 2 Cinema Gamut to Rec709 NC.cube"
+        },
+        {
+          "path": "Canon Log 3 BT.709 to Rec709 NC.cube"
+        },
+        {
+          "path": "Canon Log 3 Cinema Gamut to Rec709 NC.cube"
+        },
+        {
+          "path": "Canon Log BT.709 to Rec709 NC.cube"
+        },
+        {
+          "path": "DJI D-Log D-Gamut to Rec709 NC.cube"
+        },
+        {
+          "path": "Fujifilm F-Log F-Gamut to Rec709 NC.cube"
+        },
+        {
+          "path": "Fujifilm F-Log2 C F-Gamut C to Rec709 NC.cube"
+        },
+        {
+          "path": "Fujifilm F-Log2 F-Gamut to Rec709 NC.cube"
+        },
+        {
+          "path": "Nikon N-Log N-Gamut to Rec709 NC.cube"
+        },
+        {
+          "path": "Panasonic V-Log V-Gamut to Rec709 NC.cube"
+        },
+        {
+          "path": "RED Log3G10 RWG to Rec709 NC.cube"
+        },
+        {
+          "path": "Sony S-Log2 S-Gamut to Rec709 NC.cube"
+        },
+        {
+          "path": "Sony S-Log3 S-Gamut3 to Rec709 NC.cube"
+        },
+        {
+          "path": "Sony S-Log3 S-Gamut3.Cine to Rec709 NC.cube"
+        }
+      ]
+    }
+  ]
+}
