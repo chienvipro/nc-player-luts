@@ -210,5 +210,10 @@
     "version": "1.1",
     "url": "https://nc-player-sigma.vercel.app",
     "notes": "Bản phát hành đầu tiên: delog real-time 19 đường cong log, kho LUT tự cập nhật."
+  },
+  "app_windows": {
+    "version": "1.1",
+    "url": "https://nc-player-sigma.vercel.app",
+    "notes": "Bản Windows đầu tiên của NC Player: delog/LUT real-time cho footage log (Sony S-Log3, V-Log, F-Log, N-Log, D-Log…), màu xử lý bằng shader GPU (Direct3D 11), giải mã bằng GPU (D3D11VA/NVDEC) khi card hỗ trợ hoặc CPU đa luồng với chế độ Nhanh, kho LUT có sẵn và tự cập nhật, bài tự kiểm tra GPU (KIEM-TRA-GPU.bat). Windows 10/11 64-bit, x64 hoặc ARM64."
   }
 }
