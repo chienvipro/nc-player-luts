@@ -212,8 +212,20 @@
     "notes": "Bản phát hành đầu tiên: delog real-time 19 đường cong log, kho LUT tự cập nhật."
   },
   "app_windows": {
-    "version": "1.1",
+    "version": "1.2",
     "url": "https://nc-player-sigma.vercel.app",
-    "notes": "Bản Windows đầu tiên của NC Player: delog/LUT real-time cho footage log (Sony S-Log3, V-Log, F-Log, N-Log, D-Log…), màu xử lý bằng shader GPU (Direct3D 11), giải mã bằng GPU (D3D11VA/NVDEC) khi card hỗ trợ hoặc CPU đa luồng với chế độ Nhanh, kho LUT có sẵn và tự cập nhật, bài tự kiểm tra GPU (KIEM-TRA-GPU.bat). Windows 10/11 64-bit, x64 hoặc ARM64."
+    "notes": "NC Player 1.2 cho Windows: có bộ cài đặt (NC-Player-Setup) – cài một lần, không cần quyền quản trị, có lối tắt Start Menu; từ nay app tự cập nhật bằng nút «Cập nhật ngay». Thêm chế độ Nhanh giải mã nhẹ hơn cho máy không có GPU giải mã 4:2:2, nút đo tốc độ giải mã, sửa màu ảnh chụp khung hình.",
+    "setup": {
+      "x64": {
+        "url": "https://github.com/chienvipro/nc-player-luts/releases/download/win-v1.2/NC-Player-Setup-x64.exe",
+        "sha256": "db523accb5d8341c78976a17c2383a01e628729fe5da8cbc48ccf168fa84e91d",
+        "size": 125596982
+      },
+      "arm64": {
+        "url": "https://github.com/chienvipro/nc-player-luts/releases/download/win-v1.2/NC-Player-Setup-arm64.exe",
+        "sha256": "1e6132500df0087c79a9e29d0ca2f7f48fa8c8ff4b0535e56a0cabbb6e637efe",
+        "size": 107178421
+      }
+    }
   }
 }
