@@ -212,19 +212,19 @@
     "notes": "NC Player 1.2: tự nhận đúng hãng máy quay và chế độ log từ metadata trong file – DJI (D-Log M, tự chọn LUT DJI đúng model nếu có trong thư viện), Fujifilm (F-Log, F-Log2), Panasonic (V-Log), Canon (Canon Log); clip không có cờ log được đoán theo hãng và độ sâu bit thay vì luôn coi là S-Log3. Thêm thống kê sử dụng ẩn danh (tối đa 1 lần mỗi ngày, không gửi tên file hay đường dẫn), tắt được trong Kho LUT & cập nhật."
   },
   "app_windows": {
-    "version": "1.2",
+    "version": "1.2.1",
     "url": "https://nc-player-sigma.vercel.app",
-    "notes": "NC Player 1.2 cho Windows: có bộ cài đặt (NC-Player-Setup) – cài một lần, không cần quyền quản trị, có lối tắt Start Menu; từ nay app tự cập nhật bằng nút «Cập nhật ngay». Thêm chế độ Nhanh giải mã nhẹ hơn cho máy không có GPU giải mã 4:2:2, nút đo tốc độ giải mã, sửa màu ảnh chụp khung hình.",
+    "notes": "NC Player 1.2.1 cho Windows: tự nhận đúng hãng máy quay và chế độ log từ metadata trong file – DJI (D-Log M, tự chọn LUT DJI đúng model nếu có trong thư viện), Fujifilm (F-Log, F-Log2), Panasonic (V-Log), Canon (Canon Log); clip không có cờ log được đoán theo hãng và độ sâu bit thay vì luôn coi là S-Log3. Thêm thống kê sử dụng ẩn danh (tối đa 1 lần mỗi ngày, không gửi tên file hay đường dẫn), tắt được trong Kho LUT & cập nhật.",
     "setup": {
       "x64": {
-        "url": "https://github.com/chienvipro/nc-player-luts/releases/download/win-v1.2/NC-Player-Setup-x64.exe",
-        "sha256": "db523accb5d8341c78976a17c2383a01e628729fe5da8cbc48ccf168fa84e91d",
-        "size": 125596982
+        "url": "https://github.com/chienvipro/nc-player-luts/releases/download/win-v1.2.1/NC-Player-Setup-x64.exe",
+        "sha256": "d4b3e320830e3ae2541d325691822ee0504969309b64c5e55d97f80d5a44044c",
+        "size": 125644524
       },
       "arm64": {
-        "url": "https://github.com/chienvipro/nc-player-luts/releases/download/win-v1.2/NC-Player-Setup-arm64.exe",
-        "sha256": "1e6132500df0087c79a9e29d0ca2f7f48fa8c8ff4b0535e56a0cabbb6e637efe",
-        "size": 107178421
+        "url": "https://github.com/chienvipro/nc-player-luts/releases/download/win-v1.2.1/NC-Player-Setup-arm64.exe",
+        "sha256": "bbcfa24bb57cf6d405a9f1423745205ff3aaba1f2628d5b2104e3e56b668971d",
+        "size": 107220878
       }
     }
   },
