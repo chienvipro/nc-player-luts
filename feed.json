@@ -212,19 +212,19 @@
     "notes": "NC Player 1.4: hình nét hơn khi phóng to để soi nét (lấy mẫu Catmull-Rom, không sinh viền sáng); tua J/K/L giữ tiếng tự nhiên hơn."
   },
   "app_windows": {
-    "version": "1.2.2",
+    "version": "1.2.3",
     "url": "https://nc-player-sigma.vercel.app",
-    "notes": "NC Player 1.2.2 cho Windows: kho LUT và bản cập nhật được tải qua máy chủ của NC Player; cửa sổ Kho LUT & cập nhật gọn hơn (bỏ ô địa chỉ nguồn cập nhật).",
+    "notes": "NC Player 1.2.3 cho Windows: chế độ Nhanh chỉ làm nhẹ phần giải mã nên hình vẫn nét (thêm chế độ Nhanh nhất cho card đồ hoạ rất yếu); Chuyển động mượt – khớp tần số màn hình, clip 59,94p trên màn 60 Hz hết khựng; tiếng liền mạch hơn khi CPU bận, thêm tuỳ chọn Chuẩn hoá âm lượng.",
     "setup": {
       "x64": {
-        "url": "https://nc-player-sigma.vercel.app/download/win-v1.2.2/NC-Player-Setup-x64.exe",
-        "sha256": "74b3e14e25794a6401d7292837a852e1e54aea828e51807e41f1d6fc5f74a4cd",
-        "size": 125644704
+        "url": "https://nc-player-sigma.vercel.app/download/win-v1.2.3/NC-Player-Setup-x64.exe",
+        "sha256": "02fef71d02df10bce41b680af2bcb59b4a8d8ab94a97a7256da21aae3733e083",
+        "size": 125655341
       },
       "arm64": {
-        "url": "https://nc-player-sigma.vercel.app/download/win-v1.2.2/NC-Player-Setup-arm64.exe",
-        "sha256": "5c19bb5f8b2cfa06c4a0bde9c64ccd3fe79190fb13a08834a8f86c6f74c7a6a9",
-        "size": 107222609
+        "url": "https://nc-player-sigma.vercel.app/download/win-v1.2.3/NC-Player-Setup-arm64.exe",
+        "sha256": "977f2db95160af397cf0221541ba488e21c5bf4739a9a9f6e92632c8debe8fef",
+        "size": 107228645
       }
     }
   },
