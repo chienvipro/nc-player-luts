@@ -207,9 +207,9 @@
     }
   ],
   "app": {
-    "version": "1.1",
+    "version": "1.2",
     "url": "https://nc-player-sigma.vercel.app",
-    "notes": "Bản phát hành đầu tiên: delog real-time 19 đường cong log, kho LUT tự cập nhật."
+    "notes": "NC Player 1.2: tự nhận đúng hãng máy quay và chế độ log từ metadata trong file – DJI (D-Log M, tự chọn LUT DJI đúng model nếu có trong thư viện), Fujifilm (F-Log, F-Log2), Panasonic (V-Log), Canon (Canon Log); clip không có cờ log được đoán theo hãng và độ sâu bit thay vì luôn coi là S-Log3. Thêm thống kê sử dụng ẩn danh (tối đa 1 lần mỗi ngày, không gửi tên file hay đường dẫn), tắt được trong Kho LUT & cập nhật."
   },
   "app_windows": {
     "version": "1.2",
@@ -227,5 +227,9 @@
         "size": 107178421
       }
     }
+  },
+  "stats": {
+    "url": "https://nc-player-sigma.vercel.app/api/ping",
+    "key": "ncp-public-1"
   }
 }
