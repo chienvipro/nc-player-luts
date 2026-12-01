@@ -207,9 +207,9 @@
     }
   ],
   "app": {
-    "version": "1.3",
+    "version": "1.4",
     "url": "https://nc-player-sigma.vercel.app",
-    "notes": "NC Player 1.3: kho LUT và thông báo bản mới được tải qua máy chủ của NC Player; cửa sổ Kho LUT & cập nhật gọn hơn (bỏ ô địa chỉ nguồn cập nhật)."
+    "notes": "NC Player 1.4: hình nét hơn khi phóng to để soi nét (lấy mẫu Catmull-Rom, không sinh viền sáng); tua J/K/L giữ tiếng tự nhiên hơn."
   },
   "app_windows": {
     "version": "1.2.2",
