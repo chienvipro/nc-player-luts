@@ -207,9 +207,9 @@
     }
   ],
   "app": {
-    "version": "1.4",
+    "version": "1.5",
     "url": "https://nc-player-sigma.vercel.app",
-    "notes": "NC Player 1.4: hình nét hơn khi phóng to để soi nét (lấy mẫu Catmull-Rom, không sinh viền sáng); tua J/K/L giữ tiếng tự nhiên hơn."
+    "notes": "NC Player 1.5: mở được file Blackmagic RAW (.braw) – phát mượt (giải mã 1/2 khi phát, đủ độ phân giải khi dừng hoặc phóng to), chỉnh ISO / nhiệt độ màu / tint / phơi sáng ngay trên dữ liệu RAW, dùng được LUT máy quay nhúng trong file."
   },
   "app_windows": {
     "version": "1.2.3",
