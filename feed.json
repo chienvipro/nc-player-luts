@@ -228,6 +228,18 @@
       }
     }
   },
+  "braw_windows": {
+    "version": "6.0",
+    "url": "https://nc-player-sigma.vercel.app/download/braw-win-v6.0/NC-Player-BRAW-Windows-x64.zip",
+    "sha256": "eec172f11556631bb41f478cdc06362146b5209d49b2e9193257cce70cea8658",
+    "size": 6663484
+  },
+  "braw_windows_arm64": {
+    "version": "6.0",
+    "url": "https://nc-player-sigma.vercel.app/download/braw-win-v6.0/NC-Player-BRAW-Windows-arm64.zip",
+    "sha256": "c618527383a747b18922c188a7d0d73dee20fa786099c90cf9d7f78f11094d1e",
+    "size": 2030491
+  },
   "stats": {
     "url": "https://nc-player-sigma.vercel.app/api/ping",
     "key": "ncp-public-1"
