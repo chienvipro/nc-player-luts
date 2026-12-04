@@ -212,19 +212,19 @@
     "notes": "NC Player 1.7: xem nhanh mọi clip (MP4, MOV, BRAW) từ Finder bằng ⇧⌘X (hoặc chuột phải › Dịch vụ › Xem nhanh bằng NC Player; mở NC Player 1.7 một lần để bật) – phát ngay với màu đã chuyển: Space đóng, K phát/dừng, ←/→ đổi clip, D bật/tắt Delog, Return mở trong NC Player. Tự nhận ra clip đã là Rec.709 (bản xuất từ phần mềm dựng, iPhone, GoPro 8-bit…) nên không áp LUT log nhầm; bấm nhãn chuyển đổi trên hình hoặc phím D để bật/tắt Delog."
   },
   "app_windows": {
-    "version": "1.2.3",
+    "version": "1.3",
     "url": "https://nc-player-sigma.vercel.app",
-    "notes": "NC Player 1.2.3 cho Windows: chế độ Nhanh chỉ làm nhẹ phần giải mã nên hình vẫn nét (thêm chế độ Nhanh nhất cho card đồ hoạ rất yếu); Chuyển động mượt – khớp tần số màn hình, clip 59,94p trên màn 60 Hz hết khựng; tiếng liền mạch hơn khi CPU bận, thêm tuỳ chọn Chuẩn hoá âm lượng.",
+    "notes": "NC Player 1.3 cho Windows: mở và phát được file Blackmagic RAW (.braw). Máy đã cài Blackmagic RAW hoặc DaVinci Resolve thì dùng luôn; nếu chưa, bấm \"Tải bộ giải mã Blackmagic RAW\" ngay trong app (6,4 MB, máy ARM64 1,9 MB – chỉ ai cần mới tải). Bộ cài nhẹ hơn khoảng một phần ba nên tải và cập nhật nhanh hơn.",
     "setup": {
       "x64": {
-        "url": "https://nc-player-sigma.vercel.app/download/win-v1.2.3/NC-Player-Setup-x64.exe",
-        "sha256": "02fef71d02df10bce41b680af2bcb59b4a8d8ab94a97a7256da21aae3733e083",
-        "size": 125655341
+        "url": "https://nc-player-sigma.vercel.app/download/win-v1.3/NC-Player-Setup-x64.exe",
+        "sha256": "fe17f53f0ccc1154242dd11b2bd3655670f928ccd33d6691efd7968177586e47",
+        "size": 81965032
       },
       "arm64": {
-        "url": "https://nc-player-sigma.vercel.app/download/win-v1.2.3/NC-Player-Setup-arm64.exe",
-        "sha256": "977f2db95160af397cf0221541ba488e21c5bf4739a9a9f6e92632c8debe8fef",
-        "size": 107228645
+        "url": "https://nc-player-sigma.vercel.app/download/win-v1.3/NC-Player-Setup-arm64.exe",
+        "sha256": "68dff0b732ff8bb8845fc0bf268081d6d5d5b8ca2b0bcd375526bf0155cbb86a",
+        "size": 68206781
       }
     }
   },
