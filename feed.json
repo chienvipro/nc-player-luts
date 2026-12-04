@@ -207,9 +207,9 @@
     }
   ],
   "app": {
-    "version": "1.6",
+    "version": "1.7",
     "url": "https://nc-player-sigma.vercel.app",
-    "notes": "NC Player 1.6: bấm Space trong Finder để xem nhanh và phát clip Blackmagic RAW (.braw) – có tiếng, bảng lớn theo tỉ lệ clip, dùng LUT máy quay (mở NC Player 1.6 một lần để bật). Sửa lỗi app có thể tự thoát khi mở clip BRAW hoặc khi đóng app."
+    "notes": "NC Player 1.7: xem nhanh mọi clip (MP4, MOV, BRAW) từ Finder bằng ⇧⌘X (hoặc chuột phải › Dịch vụ › Xem nhanh bằng NC Player; mở NC Player 1.7 một lần để bật) – phát ngay với màu đã chuyển: Space đóng, K phát/dừng, ←/→ đổi clip, D bật/tắt Delog, Return mở trong NC Player. Tự nhận ra clip đã là Rec.709 (bản xuất từ phần mềm dựng, iPhone, GoPro 8-bit…) nên không áp LUT log nhầm; bấm nhãn chuyển đổi trên hình hoặc phím D để bật/tắt Delog."
   },
   "app_windows": {
     "version": "1.2.3",
