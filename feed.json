@@ -240,6 +240,12 @@
     "sha256": "c618527383a747b18922c188a7d0d73dee20fa786099c90cf9d7f78f11094d1e",
     "size": 2030491
   },
+  "braw_mac": {
+    "version": "6.0",
+    "url": "https://nc-player-sigma.vercel.app/download/braw-mac-v6.0/NC-Player-BRAW-Mac.zip",
+    "sha256": "a634ca9dbea6b477301749dadd88de231be27c7b97e3b5a7f8e3ce163eed27fa",
+    "size": 5522143
+  },
   "stats": {
     "url": "https://nc-player-sigma.vercel.app/api/ping",
     "key": "ncp-public-1"
