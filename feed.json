@@ -207,9 +207,9 @@
     }
   ],
   "app": {
-    "version": "1.7",
+    "version": "1.8",
     "url": "https://nc-player-sigma.vercel.app",
-    "notes": "NC Player 1.7: xem nhanh mọi clip (MP4, MOV, BRAW) từ Finder bằng ⇧⌘X (hoặc chuột phải › Dịch vụ › Xem nhanh bằng NC Player; mở NC Player 1.7 một lần để bật) – phát ngay với màu đã chuyển: Space đóng, K phát/dừng, ←/→ đổi clip, D bật/tắt Delog, Return mở trong NC Player. Tự nhận ra clip đã là Rec.709 (bản xuất từ phần mềm dựng, iPhone, GoPro 8-bit…) nên không áp LUT log nhầm; bấm nhãn chuyển đổi trên hình hoặc phím D để bật/tắt Delog."
+    "notes": "NC Player 1.8: bản tải nhẹ hơn (12 MB thay vì 18 MB) – thư viện Blackmagic RAW không còn nằm sẵn trong app. Máy đã cài DaVinci Resolve hoặc Blackmagic RAW Player thì NC Player dùng luôn thư viện đó; máy chưa có thì mở một clip .braw và bấm \"Tải bộ giải mã Blackmagic RAW (5,3 MB)\" – tải và cài một lần, miễn phí. Clip không tạo được ảnh thu nhỏ giờ hiện biểu tượng phim thay vì vòng quay mãi."
   },
   "app_windows": {
     "version": "1.3",
