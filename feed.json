@@ -207,9 +207,9 @@
     }
   ],
   "app": {
-    "version": "1.8",
+    "version": "1.8.1",
     "url": "https://nc-player-sigma.vercel.app",
-    "notes": "NC Player 1.8: bản tải nhẹ hơn (12 MB thay vì 18 MB) – thư viện Blackmagic RAW không còn nằm sẵn trong app. Máy đã cài DaVinci Resolve hoặc Blackmagic RAW Player thì NC Player dùng luôn thư viện đó; máy chưa có thì mở một clip .braw và bấm \"Tải bộ giải mã Blackmagic RAW (5,3 MB)\" – tải và cài một lần, miễn phí. Clip không tạo được ảnh thu nhỏ giờ hiện biểu tượng phim thay vì vòng quay mãi."
+    "notes": "NC Player 1.8.1: clip quay dọc (ví dụ quay bằng iPhone cầm dọc) giờ hiện đúng chiều trong cửa sổ chính, ảnh thu nhỏ và xem nhanh ⇧⌘X – trước đây bị nằm ngang; mục \"Khung hình\" ghi thêm góc xoay, ví dụ \"xoay 90°\". Thêm nút ly cà phê ở cuối thanh điều khiển (và mục \"Mời tác giả ly cà phê ☕…\" trong menu NC Player): nếu thấy app có ích, bạn có thể mời tác giả một ly cà phê qua mã VietQR."
   },
   "app_windows": {
     "version": "1.3",
