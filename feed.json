@@ -207,9 +207,9 @@
     }
   ],
   "app": {
-    "version": "1.8.1",
+    "version": "1.8.2",
     "url": "https://nc-player-sigma.vercel.app",
-    "notes": "NC Player 1.8.1: clip quay dọc (ví dụ quay bằng iPhone cầm dọc) giờ hiện đúng chiều trong cửa sổ chính, ảnh thu nhỏ và xem nhanh ⇧⌘X – trước đây bị nằm ngang; mục \"Khung hình\" ghi thêm góc xoay, ví dụ \"xoay 90°\". Thêm nút ly cà phê ở cuối thanh điều khiển (và mục \"Mời tác giả ly cà phê ☕…\" trong menu NC Player): nếu thấy app có ích, bạn có thể mời tác giả một ly cà phê qua mã VietQR."
+    "notes": "NC Player 1.8.2: phát video nhẹ máy hơn hẳn – điện CPU dùng giảm hơn một nửa (đo trên M2 Max). Blackmagic RAW giờ giải mã bằng GPU: clip 6K 50p tốn khoảng 0,9 GB RAM thay vì 2 GB, kéo thanh tua là hình chạy theo, clip không có tiếng cũng phát được, phím ←/→ đi đúng từng khung. Sửa lỗi: file video, LUT hoặc RAW bị hỏng không còn làm app thoát đột ngột; thả thanh tua ra, clip không còn bị dừng; clip 1440×1080 hiện đúng khổ 16:9; hai LUT trùng tên không còn đè lên nhau, LUT vừa sửa được đọc lại khi bấm \"Quét lại thư viện\", LUT hỏng được báo rõ lý do; chụp lại cùng một khung không đè ảnh cũ. Nút \"Thư mục\" trong thư viện LUT có thêm mục bỏ thư mục, thanh phơi sáng kéo được tới ±4."
   },
   "app_windows": {
     "version": "1.3.2",
